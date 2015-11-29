@@ -1,4 +1,4 @@
-Meteor parses all of the HTML files in your app folder and identifies three top-level tags: /<head>, /<body>, and /<template>.
+Meteor parses all of the HTML files in your app folder and identifies three top-level tags: '<head>, <body>, and <template>'.
 
 Head and body work like in any other browser application.
 Everything inside /<template> tags is compiled by Meteor and can be used across the HTML with {{> templateName}} or in the JS code with Template.templateName
